@@ -1,8 +1,14 @@
-# Learning Path: From Zero to Production AI/ML Engineer
+# Applied ML curriculum
 
-> A complete, hands-on curriculum that takes you from "I know Python" to "I can design, build, and deploy production AI systems."
+Twenty notebooks connect model training with evaluation, deployment and system design.
 
----
+## Three routes through the material
+
+| Goal | Start here | Deliverable |
+| --- | --- | --- |
+| Build a baseline | [ML foundations](01_ml_foundations.ipynb) and [NumPy practice](labs/Numpy.ipynb) | A reproducible split and a baseline metric |
+| Evaluate retrieval | [Embeddings and RAG](14_genai_embeddings_and_rag.ipynb) and [evaluation](16_evaluation_and_debugging.ipynb) | A question set with expected sources and unanswerable examples |
+| Plan a rollout | [Deployment](18_deployment_and_serving.ipynb) and [system design](19_system_design_for_ai.ipynb) | A latency budget, monitoring plan and rollback criteria |
 
 ## Prerequisites
 - Basic Python knowledge (variables, loops, functions)
