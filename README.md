@@ -85,3 +85,8 @@ After completing this curriculum, you will be able to:
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn scipy torch torchvision transformers datasets peft bitsandbytes accelerate rouge-score bert-score nltk sentence-transformers chromadb faiss-cpu xgboost lightgbm optuna shap mlflow wandb fastapi uvicorn pydantic locust onnx onnxruntime
 ```
+
+## Supplementary labs
+
+- [NumPy practice](labs/Numpy.ipynb) pairs with notebook 01 on ML foundations.
+- [Basic RAG with LangChain 0.3](labs/Basic_RAG_using_Langchain_v0_3.ipynb) accompanies notebook 14 on embeddings and retrieval. This example uses the 0.3 API.
